@@ -11,6 +11,8 @@ from google.genai import types
 
 
 
+import utils.transport
+import utils.session
 def generate_recommendations_from_input(user_text: str, goal_or_request: Optional[str] = None) -> dict:
     """
     Analyze community data (text or PDF content) and return structured, actionable recommendations in three categories:
